@@ -2,7 +2,7 @@
   "basics": {
     "name": "Amine Bensalah",
     "label": "Senior iOS/macOS/Backend Swift Developer",
-    "image": "/me_avatar.jpg",
+    "image": "./me_avatar.jpg",
     "url": "https://aminebensalah.com",
     "phone": "",
     "email": "",
@@ -16,6 +16,11 @@
       "region": "France"
     },
     "profiles": [
+      {
+        "network": "English",
+        "username": "Amine Bensalah",
+        "url": "https://amine2233.github.io/cvamine2233-en/"
+      },
       {
         "network": "LinkedIn",
         "username": "Amine Bensalah",
