@@ -65,18 +65,25 @@ public/               Avatar, favicon, themes
 
 ## Development
 
-Requires Node.js 20+.
+The toolchain and tasks are defined in [`mise.toml`](mise.toml), so you don't need to install Node.js yourself.
 
 ```bash
-npm ci
-npm run dev       # http://localhost:4321/cvamine2233/
-npm run build     # astro check + static build into dist/
-npm run preview   # serve dist/
+mise install        # install the pinned Node.js version
+mise run dev        # dev server on http://localhost:4321/cvamine2233/
+mise run build      # type-check + static build into dist/
+mise run preview    # build, then serve dist/
+mise run check      # type-check only
+mise run format     # format with Prettier
+mise tasks          # list all tasks
 ```
+
+Every task installs dependencies first (`npm ci`), and skips it when `package-lock.json` hasn't changed.
+
+Without mise, use Node.js 22 and run `npm ci` then `npm run dev` / `npm run build`.
 
 ## Deployment
 
-Every push to `main` builds the site and publishes it to GitHub Pages ([`.github/workflows`](.github/workflows)).
+The [deploy workflow](.github/workflows/deploy.yml) installs the toolchain with mise and runs `mise run build`, so CI and local builds use the same Node.js version and commands. Pull requests are built only; every push to `main` is built and published to GitHub Pages.
 
 ## Credits
 
