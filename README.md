@@ -1,18 +1,80 @@
-### Hi there 👋
+# cvamine2233
 
-<!--
-**amine2233/amine2233** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Online CV of **Amine Bensalah**, Senior iOS/macOS/Backend Swift developer. A single static [Astro](https://astro.build) site, in French and English, deployed to GitHub Pages.
 
-Here are some ideas to get you started:
+| Language | URL |
+| --- | --- |
+| 🇫🇷 Français | https://amine2233.github.io/cvamine2233/ |
+| 🇬🇧 English | https://amine2233.github.io/cvamine2233/en/ |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Features
 
-[![amine2233's github stats](https://github-readme-stats.vercel.app/api?username=amine2233)](https://github.com/amine2233)
+- **Bilingual (FR/EN)** from one build: French at `/`, English at `/en/`, with `hreflang` alternates and a flag switch in the header.
+- **Data-driven**: all content lives in [JSON Resume](https://jsonresume.org)-style files, with no copy in the components.
+- **Open-source projects**: grouped project cards linking to every related public repository.
+- **Command palette**: <kbd>Cmd</kbd> + <kbd>K</kbd> to open links or print the CV.
+- **Print-friendly** layout (print to PDF from the browser) and light/dark/system themes.
+
+## Project structure
+
+```
+src/
+  data/
+    cv.fr.json        French CV content
+    cv.en.json        English CV content
+  i18n/index.ts       Languages, getCV(lang), UI strings, assetUrl()
+  components/
+    CVPage.astro      Full page, rendered for a given language
+    sections/         Hero, About, Experience, Projects, Skills, Education
+  layouts/Layout.astro
+  pages/
+    index.astro       French page  (/cvamine2233/)
+    en/index.astro    English page (/cvamine2233/en/)
+public/               Avatar, favicon, themes
+```
+
+## Editing the CV
+
+- **Content** (experience, projects, skills, education): edit `src/data/cv.fr.json` and `src/data/cv.en.json`. Keep both files in sync.
+- **Interface labels** (section titles, "Show more", theme names…): edit the `ui` dictionary in `src/i18n/index.ts`.
+- **A project** is an entry in `projects`. The optional `repos` list renders one link per repository:
+
+```json
+{
+  "name": "Networking Middle",
+  "isActive": true,
+  "description": "A chain-of-responsibility networking layer…",
+  "highlights": ["Swift: URLSession adapter", "Kotlin: Ktor module"],
+  "url": "https://github.com/amine2233/swift-networking-middle",
+  "github": "https://github.com/amine2233/swift-networking-middle",
+  "repos": [
+    { "name": "swift-networking-middle", "url": "https://github.com/amine2233/swift-networking-middle" },
+    { "name": "kotlin-networking-middle", "url": "https://github.com/amine2233/kotlin-networking-middle" }
+  ]
+}
+```
+
+### Adding a language
+
+1. Add the code to `languages` in `src/i18n/index.ts`, plus a `ui` entry and a `cvs` entry.
+2. Create `src/data/cv.<lang>.json`.
+3. Add `src/pages/<lang>/index.astro` rendering `<CVPage lang="<lang>" />`.
+
+## Development
+
+Requires Node.js 20+.
+
+```bash
+npm ci
+npm run dev       # http://localhost:4321/cvamine2233/
+npm run build     # astro check + static build into dist/
+npm run preview   # serve dist/
+```
+
+## Deployment
+
+Every push to `main` builds the site and publishes it to GitHub Pages ([`.github/workflows`](.github/workflows)).
+
+## Credits
+
+Based on an Astro portfolio template by [Ariel](https://twitter.com/SmileSharks). See [LICENSE.txt](LICENSE.txt).
