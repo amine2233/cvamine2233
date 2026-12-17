@@ -11,7 +11,10 @@ import Git from "@/svg-icons/git.astro";
 import GitHub from "@/svg-icons/GitHub.astro";
 import Tailwind from "@/svg-icons/tailwind.astro";
 import Next from "@/svg-icons/next.astro";
-import { skills } from "@cv";
+import { getCV, useTranslations, type Lang } from "@/i18n";
+const { lang } = Astro.props as { lang: Lang; className?: string };
+const t = useTranslations(lang);
+const { skills } = getCV(lang);
 import Swift from "@/svg-icons/swift.astro";
 import SwiftUI from "@/svg-icons/swiftui.astro";
 import Kotlin from "@/svg-icons/kotlin.astro";
@@ -40,7 +43,7 @@ const SKILLS_ICONS: Record<string, any> = {
 };
 ---
 
-<Section className={Astro.props.className} title="Skills">
+<Section className={Astro.props.className} title={t("skills")}>
 	<ul class="[&>li>svg]:text-skin-hue inline-flex flex-wrap gap-6 [&>li>svg]:size-5 [&>li]:text-sm">
 		{
 			skills.map(({ name }) => {

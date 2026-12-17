@@ -1,25 +1,28 @@
 ---
-import { basics } from "@cv";
+import { assetUrl, getCV, type Lang } from "@/i18n";
 import Vengeance from "@/layouts/Vengeance.astro";
 
 interface Props {
 	title: string;
+	lang: Lang;
 }
 
-const { title } = Astro.props;
+const { title, lang } = Astro.props;
 
-const { image, summary, url, theme } = basics;
+const { image, summary, url, theme } = getCV(lang).basics;
 ---
 
 <!doctype html>
-<html lang="en">
+<html lang={lang}>
 	<head>
 		<meta charset="UTF-8" />
 		<title>{title}</title>
 		<meta name="description" content={summary} />
 		<meta name="viewport" content="width=device-width" />
+		<link rel="alternate" hreflang="fr" href="https://amine2233.github.io/cvamine2233/" />
+		<link rel="alternate" hreflang="en" href="https://amine2233.github.io/cvamine2233/en/" />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="preload" as="image" href={image} />
+		<link rel="preload" as="image" href={assetUrl(image)} />
 
 		<meta property="og:url" content={url} />
 		<meta property="og:type" content="website" />

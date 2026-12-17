@@ -1,12 +1,12 @@
 {
   "basics": {
     "name": "Amine Bensalah",
-    "label": "Senior iOS/macOS/Backend Swift Developer",
-    "image": "./me_avatar.jpg",
+    "label": "Développeur Senior iOS/macOS/Backend Swift",
+    "image": "me_avatar.jpg",
     "url": "https://aminebensalah.com",
     "phone": "",
     "email": "",
-    "summary": "Senior iOS/macOS Swift Developer with extensive experience in building high-quality applications. Skilled in Swift, UIKit, SwiftUI, and Xcode, with a passion for delivering seamless user experiences. Currently seeking challenging opportunities to leverage my expertise in iOS/macOS development and contribute to innovative projects.",
+    "summary": "Développeur Senior iOS/macOS Swift avec une solide expérience dans la création d'applications de qualité. Expert en Swift, UIKit, SwiftUI et Xcode, passionné par les expériences utilisateur fluides. À la recherche de projets ambitieux pour mettre à profit mon expertise iOS/macOS et contribuer à des projets innovants.",
     "theme": "purple",
     "location": {
       "address": "",
@@ -19,7 +19,7 @@
       {
         "network": "English",
         "username": "Amine Bensalah",
-        "url": "https://amine2233.github.io/cvamine2233-en/"
+        "url": "https://amine2233.github.io/cvamine2233/en/"
       },
       {
         "network": "LinkedIn",
@@ -299,7 +299,9 @@
       "startDate": "2019-10-01",
       "endDate": "2020-03-31",
       "summary": "Maintenance et développement de l'application Vestiaire Collective.",
-      "highlights": ["Création d'une nouvelle feature NewsFeed"],
+      "highlights": [
+        "Création d'une nouvelle feature NewsFeed"
+      ],
       "responsibilities": [
         "Développement d’une nouvelle feature (le fil d’actualité) en MVVM avec 96% de test coverage, maintenance de l’application, mise à jour, fix de bugs, fix retain cycle.",
         "Mise en place des bonnes pratiques (règle de codage (swift-lint), règle de formatage (swift-format), documentation du code, maintien d’un wiki sur GitLab)",
@@ -610,7 +612,9 @@
       "studyType": "Master 2",
       "startDate": "2009-09-01",
       "endDate": "2010-05-31",
-      "courses": ["Advanced Software Development Part 2"]
+      "courses": [
+        "Advanced Software Development Part 2"
+      ]
     },
     {
       "institution": "Evry Val d’Essonne University",
@@ -644,12 +648,18 @@
     {
       "name": "Figma",
       "level": "Expert",
-      "keywords": ["Design", "UI"]
+      "keywords": [
+        "Design",
+        "UI"
+      ]
     },
     {
       "name": "Sketch",
       "level": "Expert",
-      "keywords": ["Design", "UI"]
+      "keywords": [
+        "Design",
+        "UI"
+      ]
     },
     {
       "name": "Gitlab",
@@ -678,22 +688,37 @@
     {
       "name": "Objective-C",
       "level": "Expert",
-      "keywords": ["iOS Development", "Web Development"]
+      "keywords": [
+        "iOS Development",
+        "Web Development"
+      ]
     },
     {
       "name": "C Language",
       "level": "Intermediate",
-      "keywords": ["SDK Development", "Embedded Systems"]
+      "keywords": [
+        "SDK Development",
+        "Embedded Systems"
+      ]
     },
     {
       "name": "Postgresql",
       "level": "Intermediate",
-      "keywords": ["Databases", "SQL", "Data Storage", "Backend"]
+      "keywords": [
+        "Databases",
+        "SQL",
+        "Data Storage",
+        "Backend"
+      ]
     },
     {
       "name": "Git",
       "level": "Expert",
-      "keywords": ["Version Control", "Collaboration", "Source Code"]
+      "keywords": [
+        "Version Control",
+        "Collaboration",
+        "Source Code"
+      ]
     },
     {
       "name": "GitHub",
@@ -717,7 +742,12 @@
     {
       "name": "Slim PHP",
       "level": "Expert",
-      "keywords": ["micro-framework", "API", "Backend", "Auth"]
+      "keywords": [
+        "micro-framework",
+        "API",
+        "Backend",
+        "Auth"
+      ]
     },
     {
       "name": "Symfony PHP",
@@ -760,55 +790,405 @@
     {
       "name": "Markpages",
       "isActive": true,
-      "description": "A personal bookmarks for saving all your links.",
+      "description": "Un gestionnaire de favoris personnel pour sauvegarder tous vos liens.",
       "highlights": [
-        "Built with Swift/SwiftUI and Xcode-Gen using CoreData and CloudKit",
-        "macOS and iOS app's with Safari and Share extensions"
+        "Développé en Swift/SwiftUI avec XcodeGen, Core Data et CloudKit",
+        "Apps macOS et iOS avec extensions Safari et Share"
       ],
-      "url": "https://markpages.app"
+      "url": "https://markpages.app",
+      "repos": [
+        {
+          "name": "website",
+          "url": "https://github.com/markpages-app/website"
+        }
+      ]
     },
     {
       "name": "Pass for MacOS",
       "isActive": true,
-      "description": "A password manager for MacOS. using pass cli, gpg and git for sync.",
+      "description": "Un gestionnaire de mots de passe pour macOS basé sur la CLI pass, gpg et git pour la synchronisation.",
       "highlights": [
-        "Built with Swift/SwiftUI using Tuist",
-        "macOS app with Safari extensions"
+        "Développé en Swift/SwiftUI avec Tuist",
+        "App macOS avec extension Safari"
       ],
       "url": "https://github.com/amine2233/password-store-app/wiki",
-      "github": "https://github.com/amine2233/password-store-app"
+      "github": "https://github.com/amine2233/password-store-app",
+      "repos": [
+        {
+          "name": "password-store-app",
+          "url": "https://github.com/amine2233/password-store-app"
+        }
+      ]
+    },
+    {
+      "name": "himalaya-mcp",
+      "isActive": true,
+      "description": "Un exécutable Swift unique qui est à la fois une CLI mail et un serveur MCP (Model Context Protocol), pour que les agents IA lisent et envoient des e-mails.",
+      "highlights": [
+        "Swift 6, swift-argument-parser et le SDK MCP Swift",
+        "Une seule implémentation partagée entre la CLI et les outils MCP"
+      ],
+      "url": "https://github.com/amine2233/himalaya-mcp",
+      "github": "https://github.com/amine2233/himalaya-mcp",
+      "repos": [
+        {
+          "name": "himalaya-mcp",
+          "url": "https://github.com/amine2233/himalaya-mcp"
+        }
+      ]
+    },
+    {
+      "name": "AI harness & kanban-harness",
+      "isActive": true,
+      "description": "Demander à n'importe quel LLM un objet JSON typé, streamer un aperçu, le valider et suivre son coût ; utilisé par une plateforme kanban agentique.",
+      "highlights": [
+        "Package Swift pour iOS et serveur, documenté avec DocC",
+        "kanban-harness : front React 19 + TypeScript, serveur Vapor 4 et CLI"
+      ],
+      "url": "https://github.com/amine2233/swift-ia-harness",
+      "github": "https://github.com/amine2233/swift-ia-harness",
+      "repos": [
+        {
+          "name": "swift-ia-harness",
+          "url": "https://github.com/amine2233/swift-ia-harness"
+        },
+        {
+          "name": "kanban-harness",
+          "url": "https://github.com/amine2233/kanban-harness"
+        }
+      ]
+    },
+    {
+      "name": "executor-cli",
+      "isActive": true,
+      "description": "Outils en ligne de commande pour la CI/CD des projets Apple : tests, couverture, documentation, signature, lint et releases sémantiques.",
+      "highlights": [
+        "CLIs Swift livrées pour macOS et Linux (arm64/x86_64)",
+        "assay : SwiftFormat + SwiftLint + Periphery en un seul binaire",
+        "match : certificats et profils depuis S3 ou App Store Connect"
+      ],
+      "url": "https://github.com/executor-cli",
+      "github": "https://github.com/executor-cli",
+      "repos": [
+        {
+          "name": "executor",
+          "url": "https://github.com/executor-cli/executor"
+        },
+        {
+          "name": "assay-cli",
+          "url": "https://github.com/executor-cli/assay-cli"
+        },
+        {
+          "name": "match-cli",
+          "url": "https://github.com/executor-cli/match-cli"
+        },
+        {
+          "name": "semantic-release-cli",
+          "url": "https://github.com/executor-cli/semantic-release-cli"
+        },
+        {
+          "name": "swift-report-kit",
+          "url": "https://github.com/executor-cli/swift-report-kit"
+        }
+      ]
+    },
+    {
+      "name": "Dependency injection",
+      "isActive": true,
+      "description": "Injection de dépendances pour Swift 6 : valeurs @Dependency task-local et conteneur explicite à portée.",
+      "highlights": [
+        "Concurrence stricte, aucune dépendance",
+        "Contextes live / preview / test, cycles de vie singleton et transient"
+      ],
+      "url": "https://github.com/amine2233/cascade-kit",
+      "github": "https://github.com/amine2233/cascade-kit",
+      "repos": [
+        {
+          "name": "cascade-kit",
+          "url": "https://github.com/amine2233/cascade-kit"
+        },
+        {
+          "name": "DependencyInjection",
+          "url": "https://github.com/amine2233/DependencyInjection"
+        }
+      ]
+    },
+    {
+      "name": "Networking Middle",
+      "isActive": true,
+      "description": "Une couche réseau en chaîne de responsabilité (modifiers, intercepteurs) au-dessus d'un moteur HTTP injecté, en Swift et Kotlin.",
+      "highlights": [
+        "Swift : adaptateurs URLSession et swift-openapi-runtime",
+        "Kotlin : cœur sans dépendance HTTP et module Ktor"
+      ],
+      "url": "https://github.com/amine2233/swift-networking-middle",
+      "github": "https://github.com/amine2233/swift-networking-middle",
+      "repos": [
+        {
+          "name": "swift-networking-middle",
+          "url": "https://github.com/amine2233/swift-networking-middle"
+        },
+        {
+          "name": "swift-networking-middle-openapi-runtime",
+          "url": "https://github.com/amine2233/swift-networking-middle-openapi-runtime"
+        },
+        {
+          "name": "kotlin-networking-middle",
+          "url": "https://github.com/amine2233/kotlin-networking-middle"
+        }
+      ]
+    },
+    {
+      "name": "Redux & state machines",
+      "isActive": true,
+      "description": "Gestion d'état unidirectionnelle et machines à états finis, avec des API équivalentes en Swift et Kotlin.",
+      "highlights": [
+        "Intégrations SwiftUI et Jetpack Compose",
+        "Versions Kotlin basées sur coroutines/StateFlow et Kotlin Multiplatform"
+      ],
+      "url": "https://github.com/amine2233/swift-redux-kit",
+      "github": "https://github.com/amine2233/swift-redux-kit",
+      "repos": [
+        {
+          "name": "swift-redux-kit",
+          "url": "https://github.com/amine2233/swift-redux-kit"
+        },
+        {
+          "name": "kotlin-redux-kit",
+          "url": "https://github.com/amine2233/kotlin-redux-kit"
+        },
+        {
+          "name": "StateMachine",
+          "url": "https://github.com/amine2233/StateMachine"
+        },
+        {
+          "name": "kotlin-statemachine",
+          "url": "https://github.com/amine2233/kotlin-statemachine"
+        }
+      ]
+    },
+    {
+      "name": "Validation",
+      "isActive": true,
+      "description": "Validation de modèles déclarative et composable, partagée entre front et back.",
+      "highlights": [
+        "Versions Swift (inspirée de Vapor) et Kotlin",
+        "Module optionnel Ktor RequestValidation"
+      ],
+      "url": "https://github.com/amine2233/Validation",
+      "github": "https://github.com/amine2233/Validation",
+      "repos": [
+        {
+          "name": "Validation",
+          "url": "https://github.com/amine2233/Validation"
+        },
+        {
+          "name": "kotlin-validation",
+          "url": "https://github.com/amine2233/kotlin-validation"
+        }
+      ]
+    },
+    {
+      "name": "Cordis plugin kernel",
+      "isActive": true,
+      "description": "Portages non officiels du noyau Cordis « tout est plugin » : effets de bord à portée et composition de services.",
+      "highlights": [
+        "Implémentations Swift 6 et Kotlin Multiplatform"
+      ],
+      "url": "https://github.com/amine2233/swift-cordis",
+      "github": "https://github.com/amine2233/swift-cordis",
+      "repos": [
+        {
+          "name": "swift-cordis",
+          "url": "https://github.com/amine2233/swift-cordis"
+        },
+        {
+          "name": "kotlin-cordis",
+          "url": "https://github.com/amine2233/kotlin-cordis"
+        }
+      ]
+    },
+    {
+      "name": "Git & OpenPGP kits",
+      "isActive": true,
+      "description": "Briques Swift pour Git et le chiffrement : API GitHub/GitLab, libgit2 et GopenPGP.",
+      "highlights": [
+        "Clients GitHub et GitLab indépendants du fournisseur",
+        "XCFrameworks précompilés (libgit2 + libssh2 + OpenSSL, GopenPGP) via SwiftPM"
+      ],
+      "url": "https://github.com/amine2233/swift-git-provider-kit",
+      "github": "https://github.com/amine2233/swift-git-provider-kit",
+      "repos": [
+        {
+          "name": "swift-git-provider-kit",
+          "url": "https://github.com/amine2233/swift-git-provider-kit"
+        },
+        {
+          "name": "swift-libgit2-wrapper-kit",
+          "url": "https://github.com/amine2233/swift-libgit2-wrapper-kit"
+        },
+        {
+          "name": "spm-libgit2",
+          "url": "https://github.com/amine2233/spm-libgit2"
+        },
+        {
+          "name": "swift-gopengpg-wrapper-kit",
+          "url": "https://github.com/amine2233/swift-gopengpg-wrapper-kit"
+        },
+        {
+          "name": "spm-gopengpg",
+          "url": "https://github.com/amine2233/spm-gopengpg"
+        }
+      ]
+    },
+    {
+      "name": "Data, storage & logging",
+      "isActive": true,
+      "description": "Packages d'infrastructure réutilisables pour les plateformes Apple et Linux.",
+      "highlights": [
+        "Couche SwiftData partagée entre app et extensions, compatible CloudKit",
+        "Protocole de stockage distant avec implémentation AWS S3",
+        "Logging composable au-dessus de swift-log"
+      ],
+      "url": "https://github.com/amine2233/swift-database",
+      "github": "https://github.com/amine2233/swift-database",
+      "repos": [
+        {
+          "name": "swift-database",
+          "url": "https://github.com/amine2233/swift-database"
+        },
+        {
+          "name": "swift-remote-files-storage",
+          "url": "https://github.com/amine2233/swift-remote-files-storage"
+        },
+        {
+          "name": "swift-logger-kit",
+          "url": "https://github.com/amine2233/swift-logger-kit"
+        }
+      ]
+    },
+    {
+      "name": "Testing & UI toolkit",
+      "isActive": true,
+      "description": "Bibliothèques pour les tests et les apps UIKit/AppKit.",
+      "highlights": [
+        "DSL Given/When/Then pour Swift Testing, ordre vérifié à la compilation",
+        "Diff de tableaux et d'arbres (Heckel, Myers) avec mises à jour animées",
+        "Services AppDelegate composables"
+      ],
+      "url": "https://github.com/amine2233/swift-testing-bdd",
+      "github": "https://github.com/amine2233/swift-testing-bdd",
+      "repos": [
+        {
+          "name": "swift-testing-bdd",
+          "url": "https://github.com/amine2233/swift-testing-bdd"
+        },
+        {
+          "name": "Diffable",
+          "url": "https://github.com/amine2233/Diffable"
+        },
+        {
+          "name": "ApplicationDelegate",
+          "url": "https://github.com/amine2233/ApplicationDelegate"
+        }
+      ]
+    },
+    {
+      "name": "Design systems",
+      "isActive": true,
+      "description": "Bibliothèques de composants de design system pour Jetpack Compose et SwiftUI.",
+      "highlights": [
+        "Atomic design, tokens clair/sombre, mises en page téléphone et tablette",
+        "Composants testés par captures d'écran"
+      ],
+      "url": "https://github.com/amine2233/kotlin-design-system-kit",
+      "github": "https://github.com/amine2233/kotlin-design-system-kit",
+      "repos": [
+        {
+          "name": "kotlin-design-system-kit",
+          "url": "https://github.com/amine2233/kotlin-design-system-kit"
+        },
+        {
+          "name": "design-system-swiftui",
+          "url": "https://github.com/amine2233/design-system-swiftui"
+        }
+      ]
+    },
+    {
+      "name": "API clients",
+      "isActive": true,
+      "description": "Clients Swift typés générés à partir de spécifications OpenAPI.",
+      "highlights": [
+        "API REST GitHub et LiteLLM avec Swift OpenAPI Generator",
+        "Profils et certificats App Store Connect pour la signature"
+      ],
+      "url": "https://github.com/amine2233/swift-github-open-api",
+      "github": "https://github.com/amine2233/swift-github-open-api",
+      "repos": [
+        {
+          "name": "swift-github-open-api",
+          "url": "https://github.com/amine2233/swift-github-open-api"
+        },
+        {
+          "name": "lite-llm-api-client",
+          "url": "https://github.com/amine2233/lite-llm-api-client"
+        },
+        {
+          "name": "apple-developer-api",
+          "url": "https://github.com/amine2233/apple-developer-api"
+        }
+      ]
+    },
+    {
+      "name": "Developer tooling",
+      "isActive": true,
+      "description": "Outils partagés de CI et de productivité.",
+      "highlights": [
+        "GitHub Actions réutilisables pour les bibliothèques Swift et Kotlin, pilotées par mise",
+        "Extension Raycast et plugin herdr",
+        "Plugin asdf/mise pour Mint"
+      ],
+      "url": "https://github.com/amine2233/ci-shared",
+      "github": "https://github.com/amine2233/ci-shared",
+      "repos": [
+        {
+          "name": "ci-shared",
+          "url": "https://github.com/amine2233/ci-shared"
+        },
+        {
+          "name": "kotlin-ci-shared",
+          "url": "https://github.com/amine2233/kotlin-ci-shared"
+        },
+        {
+          "name": "raycast-dev-project-launcher",
+          "url": "https://github.com/amine2233/raycast-dev-project-launcher"
+        },
+        {
+          "name": "herdr-plugin-kanban",
+          "url": "https://github.com/amine2233/herdr-plugin-kanban"
+        },
+        {
+          "name": "asdf-mint",
+          "url": "https://github.com/amine2233/asdf-mint"
+        }
+      ]
     },
     {
       "name": "RTM transport",
       "isActive": false,
-      "description": "A native mobile app to plan your transport journey.",
+      "description": "Une application mobile native pour planifier vos trajets en transport.",
       "highlights": [
-        "Built with Objective-C/UIKit for iOS app",
-        "Built with Java/Android SDK for Android app"
+        "Développée en Objective-C/UIKit pour iOS",
+        "Développée en Java/Android SDK pour Android"
       ]
     },
     {
       "name": "Algerian CodePostal",
       "isActive": false,
-      "description": "A native mobile app to see all postal code and city information for Algerian cities.",
-      "highlights": ["Built with Objective-C/UIKit for iOS app"]
-    },
-    {
-      "name": "DependencyInjection",
-      "isActive": true,
-      "description": "A small and tested SPM package work on macOS and Linux to manage all the dependenies inside the app.",
-      "highlights": ["Built with swift"],
-      "github": "https://github.com/amine2233/DependencyInjection"
-    },
-    {
-      "name": "SPM Packages",
-      "isActive": true,
-      "description": "A small and tested SPM packages work on macOS and Linux to reuse over many professional and personal app and api project.",
+      "description": "Une application mobile native pour consulter les codes postaux et les informations des villes algériennes.",
       "highlights": [
-        "Built with swift",
-        "Build with PHP and deployed using Composer"
-      ],
-      "github": "https://github.com/amine2233"
+        "Développée en Objective-C/UIKit pour iOS"
+      ]
     }
   ]
 }

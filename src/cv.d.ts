@@ -130,6 +130,12 @@ interface Projects {
   highlights: Highlight;
   url: string;
   github?: string;
+  repos?: Array<Repo>;
+}
+
+interface Repo {
+  name: string;
+  url: string;
 }
 
 interface Interests {
