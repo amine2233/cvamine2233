@@ -1,5 +1,7 @@
 ---
 import Theme from "@/svg-icons/themeSwitch.astro";
+import { useTranslations, type Lang } from "@/i18n";
+const t = useTranslations((Astro.props as { lang: Lang }).lang);
 ---
 
 <div class="no-print inline-flex items-center">
@@ -15,9 +17,9 @@ import Theme from "@/svg-icons/themeSwitch.astro";
 	<div class="group/theme flex items-center gap-2">
 		<label for="themeSwitch" class="flex items-center gap-1 text-sm font-medium leading-6 text-skin-base transition-transform ease-in-out group-hover/theme:rotate-45"> <Theme /></label>
 		<select id="themeSwitch" name="themeSwitch" class="focus:ring-skin-hue ring-skin-muted block w-full rounded-md border-0 py-1.5 pl-3 pr-10 text-skin-base ring-1 ring-inset focus:ring-2 sm:text-sm sm:leading-6">
-			<option value="system">System</option>
-			<option value="dark">Dark</option>
-			<option value="light">Light</option>
+			<option value="system">{t("themeSystem")}</option>
+			<option value="dark">{t("themeDark")}</option>
+			<option value="light">{t("themeLight")}</option>
 		</select>
 	</div>
 
